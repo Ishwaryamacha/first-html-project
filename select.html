@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Select a Wonder</title>
+</head>
+<body>
+
+  <header>
+    <h1 style="text-align:center;">🌍 Choose a Wonder</h1>
+    <nav style="text-align:center;">
+      <a href="index.html">🏠 Home</a> | 
+      <a href="wonders.html">All Wonders</a>
+    </nav>
+    <hr>
+  </header>
+
+  <!-- Dropdown Selector -->
+  <main style="text-align:center; margin: 50px;">
+    <form>
+      <label for="wonder">Select a Wonder:</label>
+      <select id="wonder" name="wonder" onchange="location = this.value;">
+        <option value="">-- Choose a Wonder --</option>
+        <option value="wonders.html#tajmahal">Taj Mahal</option>
+        <option value="wonders.html#colosseum">Colosseum</option>
+        <option value="wonders.html#chichen">Chichen Itza</option>
+        <option value="wonders.html#machupicchu">Machu Picchu</option>
+        <option value="wonders.html#christ">Christ the Redeemer</option>
+        <option value="wonders.html#petra">Petra</option>
+        <option value="wonders.html#greatwall">Great Wall of China</option>
+      </select>
+    </form>
+  </main>
+
+  <footer style="text-align:center;">
+    <p>© 2025 Virtual Tour - 7 Wonders | Selector</p>
+  </footer>
+
+</body>
+</html>
